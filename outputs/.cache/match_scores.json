@@ -1,0 +1,92 @@
+{
+  "d17b0e13412e1548f40c8329f0071fca78e6a5212b550620e8061604183a661b": {
+    "match_score": 73,
+    "missing_skills": [],
+    "reasoning": "LLM unavailable; used rule-based score as fallback."
+  },
+  "8ba61a2cb581719134e4483941fd56dcdc29be1df0f5ef03dcabef9f42355cbb": {
+    "match_score": 70,
+    "missing_skills": [],
+    "reasoning": "LLM unavailable; used rule-based score as fallback."
+  },
+  "ce80a9c74fc691943412ff7603e3dd1b1930865c3406e631910f443893310db3": {
+    "match_score": 70,
+    "missing_skills": [],
+    "reasoning": "LLM unavailable; used rule-based score as fallback."
+  },
+  "3523b2ef128827cc467b0503608f2e59bec26f48639be7f4b4f6d12b6ee6b826": {
+    "match_score": 70,
+    "missing_skills": [],
+    "reasoning": "LLM unavailable; used rule-based score as fallback."
+  },
+  "34675ff9dfcc30f36c7e4b036db11c3eb206823131ac1062a80a14a72606fe05": {
+    "match_score": 70,
+    "missing_skills": [],
+    "reasoning": "LLM unavailable; used rule-based score as fallback."
+  },
+  "742100eb5c94a1499e151880a0a0fb0cc941d3b869b0bf618c0d56bc8b62d6ed": {
+    "match_score": 63,
+    "missing_skills": [],
+    "reasoning": "LLM unavailable; used rule-based score as fallback."
+  },
+  "e8ea73547f3997aaee54ed70caecc435074062394167e254f3948cea5e0b82ad": {
+    "match_score": 61,
+    "missing_skills": [],
+    "reasoning": "LLM unavailable; used rule-based score as fallback."
+  },
+  "622d8d3c3536a9d0b890eb2cf08d20ad945a6f6b02df328b800690b4121968a9": {
+    "match_score": 51,
+    "missing_skills": [],
+    "reasoning": "LLM unavailable; used rule-based score as fallback."
+  },
+  "7ff83de0852b06d6f5c7e6a2fca42f000c912e8fbff8a195d8bb168a2999cbb0": {
+    "match_score": 51,
+    "missing_skills": [],
+    "reasoning": "LLM unavailable; used rule-based score as fallback."
+  },
+  "7a6d2efaee3460d69529afb37784cf1f6b5b95b93a75cae21e72d9558e6e40e9": {
+    "match_score": 51,
+    "missing_skills": [],
+    "reasoning": "LLM unavailable; used rule-based score as fallback."
+  },
+  "03e663f71bda04429a019d5511f4ef004d15c7ecd9e327ac3f69f775c11a82b1": {
+    "match_score": 51,
+    "missing_skills": [],
+    "reasoning": "LLM unavailable; used rule-based score as fallback."
+  },
+  "34b9a5389b2f606c03282bf1bb06a8755718cf3b64f34cbe071a8ef8e692791e": {
+    "match_score": 51,
+    "missing_skills": [],
+    "reasoning": "LLM unavailable; used rule-based score as fallback."
+  },
+  "d7f18000ad128ed3bbdbaf6b07cae1f5500d1b26506a96b9cb54d9f2391828d3": {
+    "match_score": 51,
+    "missing_skills": [],
+    "reasoning": "LLM unavailable; used rule-based score as fallback."
+  },
+  "99ee33ad8af21cb3df5f4435a880b4998ab1fca2e0316b4903c38233c560b888": {
+    "match_score": 51,
+    "missing_skills": [],
+    "reasoning": "LLM unavailable; used rule-based score as fallback."
+  },
+  "09a75d5138f99959d7a6adb3f857728c7d25d733b94d245c180c0cde77846f39": {
+    "match_score": 51,
+    "missing_skills": [],
+    "reasoning": "LLM unavailable; used rule-based score as fallback."
+  },
+  "edac800ab40b8ed32f65324c6998ec71758888c688114666644974acef613489": {
+    "match_score": 51,
+    "missing_skills": [],
+    "reasoning": "LLM unavailable; used rule-based score as fallback."
+  },
+  "7cc2f22cac451fea6c87b71eb6eab489a49be8e9d0a11a0ad471df88d8221950": {
+    "match_score": 51,
+    "missing_skills": [],
+    "reasoning": "LLM unavailable; used rule-based score as fallback."
+  },
+  "ccf5282d685d1e0bfb1b627792da29f93ce78ed85c6d3598568a5b14692f64da": {
+    "match_score": 51,
+    "missing_skills": [],
+    "reasoning": "LLM unavailable; used rule-based score as fallback."
+  }
+}

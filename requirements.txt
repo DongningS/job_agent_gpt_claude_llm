@@ -1,0 +1,14 @@
+# ── Core (original) ───────────────────────────────────────────────────────────
+openai>=1.0.0
+anthropic>=0.20.0
+python-docx
+python-dotenv
+python-jobspy
+
+# ── Job sources ───────────────────────────────────────────────────────────────
+# Optional: python-jobspy (used for --source jobspy)
+# Install manually if needed: pip install python-jobspy
+# python-jobspy>=1.1.0
+
+# Source C & D: HTTP requests (used by jsearch + llm_careers page fetcher)
+requests>=2.31.0

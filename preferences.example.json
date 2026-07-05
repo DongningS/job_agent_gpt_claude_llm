@@ -1,0 +1,40 @@
+{
+  "target_titles": [
+    "software engineer",
+    "backend engineer",
+    "machine learning engineer",
+    "data engineer"
+  ],
+  "locations": [
+    "Shanghai",
+    "Remote"
+  ],
+  "remote_preference": "any",
+  "min_salary_cad": 0,
+  "score_threshold": 70,
+  "salary_threshold_cad": 200000,
+  "max_jobs_for_llm_match": 8,
+  "max_jobs_to_generate": 3,
+  "must_have_keywords": [
+    "Python",
+    "SQL"
+  ],
+  "nice_to_have_keywords": [
+    "AWS",
+    "Docker",
+    "Kubernetes",
+    "React",
+    "PyTorch"
+  ],
+  "exclude_keywords": [
+    "unpaid internship"
+  ],
+  "exclude_companies": [],
+  "weights": {
+    "title": 20,
+    "location": 15,
+    "salary": 15,
+    "keywords": 20,
+    "llm": 30
+  }
+}
